@@ -1,0 +1,19 @@
+{
+  "name": "mybus-daejeon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "대전광역시 주변 버스 정류장 및 공식 실시간 도착 정보 웹앱",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "fast-xml-parser": "^4.5.3"
+  }
+}
